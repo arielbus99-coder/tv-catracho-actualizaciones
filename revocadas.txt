@@ -1,2 +1,2 @@
 # Licencias canceladas: una linea por cliente, con el codigo del aparato. Ej:  
-E87Z-66Q3 # Nahun
+E87Z-6654 # Pedro
