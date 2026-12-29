@@ -1,0 +1,1 @@
+# Licencias canceladas: una linea por cliente, con el codigo del aparato. Ej:  ABCD-2345 # nombre
