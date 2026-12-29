@@ -1,2 +1,3 @@
 # Licencias canceladas: una linea por cliente, con el codigo del aparato. Ej:  
 E87Z-6654 # Pedro
+TEST-9999 # Prueba
