@@ -1,4 +1,3 @@
-# Codigos de aparato a los que se les quito la licencia (sin bloquear): un codigo por linea, por ejemplo XXXX-XXXX
 YFHU-UTTY
 922G-7Y2T
 YFD9-J2UY
